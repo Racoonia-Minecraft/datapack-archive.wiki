@@ -1,5 +1,3 @@
-# Libament
-
 Libament adds one simple item to the game, the present.
 The present can be placed to gift other players some items.
 
@@ -11,21 +9,7 @@ The present can be placed to gift other players some items.
 
 ## Usage
 
-1. Place the present on an unobstructed block. Replaceable blocks are:
-   - Air
-   - Fire
-   - Lava
-   - Water
-   - Grass (normal & tall)
-   - Fern (normal & large)
-   - Sea Grass (normal & tall)
-   - Vines
-   - Glow Lichen
-   - Dead Bush
-   - Crimson Roots
-   - Warped Roots
-   - Hanging Roots
-   - Nether Sprouts
+1. Place the present on an unobstructed block. A list with replaceable blocks can be found [here](https://github.com/Racoonia-Datapacks/datapacks/wiki/Racooniacore#replaceable-blocks)
 
 2. If the present was placed successfully, a chest should have appeared. Open the chest and place the items, you want to put into the present, in it.
 <img height="200" src=https://github.com/Racoonia-Datapacks/datapacks/assets/76227605/a32fd9ef-18c9-4206-bf7a-f10bcfc7e12a alt="placed present"/>
