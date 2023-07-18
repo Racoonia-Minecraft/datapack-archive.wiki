@@ -1,5 +1,3 @@
-# Racooniacore
-
 Racooniacore is the core library of most racoonia datapacks.
 
 ## Replaceable Blocks
